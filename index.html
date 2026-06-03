@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SciencePlay</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@1,700&family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- MENU -->
+
+<nav>
+
+<div class="logo">
+SciencePlay
+</div>
+
+<ul>
+
+<li><a href="#inicio">Inicio</a></li>
+
+<li><a href="#temas">Temas</a></li>
+
+<li><a href="#quiz">Quiz</a></li>
+
+<li><a href="#verdadero">V/F</a></li>
+
+<li><a href="#animalJuego">Animal</a></li>
+
+<li><a href="#memorama">Memorama</a></li>
+
+<li><a href="#sopa">Sopa</a></li>
+
+<li><a href="#ruleta">Ruleta</a></li>
+
+<li><a href="#progreso">Progreso</a></li>
+
+</ul>
+
+</nav>
+
+<!-- PORTADA -->
+
+<header id="inicio">
+
+<div class="hero">
+
+<h1>SciencePlay</h1>
+
+<h2>
+Aprende Ciencias Naturales Jugando
+</h2>
+
+<p>
+
+Explora ecosistemas,
+sistema solar,
+cuerpo humano
+y educación ambiental
+mediante juegos interactivos.
+
+</p>
+
+<a href="#temas"
+class="btn">
+
+Comenzar
+
+</a>
+
+</div>
+
+</header>
+
+<!-- TEMAS -->
+
+<section id="temas">
+
+<h2 class="titulo">
+
+📚 Temas de Ciencias Naturales
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e">
+
+<h3>🌎 Ecosistemas</h3>
+
+<p>
+Relaciones entre seres vivos
+y medio ambiente.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564">
+
+<h3>🚀 Sistema Solar</h3>
+
+<p>
+Planetas, estrellas y galaxias.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1576086213369-97a306d36557">
+
+<h3>🫀 Cuerpo Humano</h3>
+
+<p>
+Órganos y sistemas del cuerpo.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1492496913980-501348b61469">
+
+<h3>♻️ Educación Ambiental</h3>
+
+<p>
+Cuidado y protección del planeta.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUIZ CIENTÍFICO -->
+
+<section id="quiz">
+
+<h2 class="titulo">
+🧪 Quiz Científico
+</h2>
+
+<div class="game-card">
+
+<h3>
+Fotosíntesis
+</h3>
+
+<p>
+¿Qué proceso utilizan las plantas para fabricar su alimento?
+</p>
+
+<button onclick="quizCorrecto()">
+Fotosíntesis
+</button>
+
+<button onclick="incorrecto('quizResultado')">
+Digestión
+</button>
+
+<button onclick="incorrecto('quizResultado')">
+Respiración
+</button>
+
+<p id="quizResultado"></p>
+
+</div>
+
+</section>
+
+<!-- VERDADERO O FALSO -->
+
+<section id="verdadero">
+
+<h2 class="titulo">
+🌎 Verdadero o Falso
+</h2>
+
+<div class="game-card">
+
+<p>
+La Tierra gira alrededor del Sol.
+</p>
+
+<button onclick="verdadero()">
+Verdadero
+</button>
+
+<button onclick="falso()">
+Falso
+</button>
+
+<p id="vfResultado"></p>
+
+</div>
+
+</section>
+
+<!-- ADIVINA EL ANIMAL -->
+
+<section id="animalJuego">
+
+<h2 class="titulo">
+🐟 Adivina el Animal
+</h2>
+
+<div class="game-card">
+
+<p>
+Tengo escamas y vivo en el agua.
+</p>
+
+<input
+type="text"
+id="animal"
+placeholder="Escribe tu respuesta">
+
+<button onclick="animal()">
+Responder
+</button>
+
+<p id="animalResultado"></p>
+
+</div>
+
+</section>
+
+<!-- MEMORAMA -->
+
+<section id="memorama">
+
+<h2 class="titulo">
+🧠 Memorama Científico
+</h2>
+
+<p class="descripcion-juego">
+Encuentra las parejas relacionadas con las Ciencias Naturales.
+</p>
+
+<div class="memory-grid">
+
+<div class="memory-card" data-animal="🌎">?</div>
+<div class="memory-card" data-animal="🌎">?</div>
+
+<div class="memory-card" data-animal="🚀">?</div>
+<div class="memory-card" data-animal="🚀">?</div>
+
+<div class="memory-card" data-animal="🫀">?</div>
+<div class="memory-card" data-animal="🫀">?</div>
+
+<div class="memory-card" data-animal="🌱">?</div>
+<div class="memory-card" data-animal="🌱">?</div>
+
+</div>
+
+<p id="memoryResult"></p>
+
+</section>
+
+<!-- SOPA DE LETRAS -->
+
+<section id="sopa">
+
+<h2 class="titulo">
+🔍 Sopa de Letras Científica
+</h2>
+
+<div class="sopa-container">
+
+<p>
+<strong>Encuentra estas palabras:</strong>
+</p>
+
+<ul>
+<li>PLANETA</li>
+<li>ANIMAL</li>
+<li>CELULA</li>
+<li>SOL</li>
+</ul>
+
+<div class="word-grid">
+
+<div>P</div>
+<div>L</div>
+<div>A</div>
+<div>N</div>
+<div>E</div>
+<div>T</div>
+<div>A</div>
+
+<div>C</div>
+<div>E</div>
+<div>L</div>
+<div>U</div>
+<div>L</div>
+<div>A</div>
+<div>X</div>
+
+<div>A</div>
+<div>N</div>
+<div>I</div>
+<div>M</div>
+<div>A</div>
+<div>L</div>
+<div>Y</div>
+
+<div>S</div>
+<div>O</div>
+<div>L</div>
+<div>Z</div>
+<div>Q</div>
+<div>R</div>
+<div>T</div>
+
+</div>
+
+<button onclick="resolverSopa()">
+He encontrado las palabras
+</button>
+
+<p id="sopaResultado"></p>
+
+</div>
+
+</section>
+
+<!-- RULETA -->
+
+<section id="ruleta">
+
+<h2 class="titulo">
+🎡 Ruleta Científica
+</h2>
+
+<div class="game-card">
+
+<h3>
+Gira y descubre un reto
+</h3>
+
+<div id="resultadoRuleta">
+❓
+</div>
+
+<button onclick="girarRuleta()">
+Girar Ruleta
+</button>
+
+<p id="mensajeRuleta"></p>
+
+</div>
+
+</section>
+
+<!-- PROGRESO -->
+
+<section id="progreso">
+
+<h2 class="titulo">
+🏆 Tu Progreso
+</h2>
+
+<div class="panel">
+
+<h3 id="nivel">
+🌱 Explorador Científico
+</h3>
+
+<h1 id="score">
+0 puntos
+</h1>
+
+<div class="barra-contenedor">
+
+<div
+class="barra"
+id="barra">
+</div>
+
+</div>
+
+<h2>
+🏅 Insignias
+</h2>
+
+<div id="insignias">
+Aún no obtenidas
+</div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICADO -->
+
+<section id="certificado">
+
+<h2 class="titulo">
+📜 Certificado
+</h2>
+
+<div class="certificado">
+
+<h1>
+CERTIFICADO DE LOGRO
+</h1>
+
+<p>
+SciencePlay certifica que el estudiante
+ha participado satisfactoriamente en las
+actividades de Ciencias Naturales.
+</p>
+
+<button onclick="window.print()">
+🖨️ Imprimir Certificado
+</button>
+
+</div>
+
+</section>
+
+<!-- PROFESOR VIRTUAL -->
+
+<div id="profesor">
+
+<div id="avatar">
+🧑‍🔬
+</div>
+
+<div id="burbuja">
+
+<h4>
+Profesor Science
+</h4>
+
+<p id="mensajeProfesor">
+
+👋 Hola, ¿estás listo para aprender Ciencias Naturales?
+
+</p>
+
+</div>
+
+</div>
+
+<!-- SONIDO -->
+
+<audio id="sonidoPuntos">
+
+<source
+src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>
+SciencePlay
+</h2>
+
+<p>
+Plataforma educativa basada en gamificación
+para aprender Ciencias Naturales.
+</p>
+
+<p>
+© 2026 SciencePlay
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
